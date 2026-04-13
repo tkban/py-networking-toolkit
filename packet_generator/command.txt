@@ -1,0 +1,10 @@
+
+### 每秒 1000 封包，持續 10 秒
+python packet_gen.py --src-mac 00:11:22:33:44:55 --dst-mac aa:bb:cc:dd:ee:ff --src-ip 192.168.1.10 --dst-ip 192.168.1.20 --proto UDP --src-port 12345 --dst-port 80 --payload-size 500 --pps 1000 --duration 10
+
+### 以大約 500 Mbps 的速率發送，持續 5 秒
+python packet_gen.py --src-mac 00:11:22:33:44:55 --dst-mac aa:bb:cc:dd:ee:ff --src-ip 192.168.1.10 --dst-ip 192.168.1.20 --proto TCP --src-port 5000 --dst-port 80 --payload-size 1400 --mbps 500 --duration 5
+
+
+### packet_gen_2.py
+python packet_gen.py --src-mac 00:11:22:33:44:55 --dst-mac aa:bb:cc:dd:ee:ff --src-ip 192.168.1.10 --dst-ip 192.168.1.20 --proto UDP --src-port 12345 --dst-port 80 --payload-size 200 --count 3

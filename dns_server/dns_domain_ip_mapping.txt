@@ -1,0 +1,32 @@
+www.google.com 1.1.1.1, 2.2.2.2, 2000:2233:aaaa::1
+www.sky.com REFUSE
+www.yahoo.com REFUSE
+www.yahoo.com.tw REFUSE
+www.ok.com 1.2.3.4, 2001:db8::1
+rcode1.com    RCODE_1
+formerr.com   RCODE_1
+rcode2.com    RCODE_2
+servfail.com  RCODE_2
+rcode3.com    RCODE_3
+nxdomain.com  RCODE_3
+rcode4.com    RCODE_4
+notimp.com    RCODE_4
+rcode5.com    RCODE_5
+refused.com   RCODE_5
+rcode6.com    RCODE_6
+yxdomain.com  RCODE_6
+rcode7.com    RCODE_7
+yxrrset.com   RCODE_7
+rcode8.com    RCODE_8
+nxrrset.com   RCODE_8
+rcode9.com    RCODE_9
+notauth.com   RCODE_9
+rcode10.com   RCODE_10
+notzone.com   RCODE_10
+rcode11.com   RCODE_11
+rcode12.com   RCODE_12
+rcode13.com   RCODE_13
+rcode14.com   RCODE_14
+rcode15.com   RCODE_15
+webpa.ems.connect.lab.isp.sky.com RCODE_5
+www.sky.com RCODE_5
